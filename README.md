@@ -97,5 +97,5 @@ Each problem is implemented in a separate file.
 
 ## 👤 Author
 
-**Kashvi Kumar**
-**Section-A**
+**Uddeshya Rai*
+**Section-D**
